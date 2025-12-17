@@ -1,0 +1,52 @@
+table_name,column_name,data_type
+contact_messages,id,uuid
+contact_messages,created_at,timestamp with time zone
+contact_messages,name,text
+contact_messages,email,text
+contact_messages,subject,text
+contact_messages,message,text
+contact_messages,is_read,boolean
+diagnoses,id,uuid
+diagnoses,created_at,timestamp with time zone
+diagnoses,governorate,text
+diagnoses,age,integer
+diagnoses,gender,text
+diagnoses,disease_id,text
+diagnoses,disease_name,text
+diagnoses,is_emergency,boolean
+diagnoses,symptoms,jsonb
+diseases,id,text
+diseases,name,text
+diseases,description,text
+diseases,symptoms,jsonb
+diseases,treatments,jsonb
+diseases,prevention,jsonb
+diseases,causes,jsonb
+diseases,complications,jsonb
+diseases,diagnosis_method,text
+diseases,symptom_weights,jsonb
+security_keys,id,text
+security_keys,public_key,text
+security_keys,encrypted_private_key,text
+security_keys,created_at,timestamp with time zone
+security_keys,updated_at,timestamp with time zone
+site_content,id,text
+site_content,content,jsonb
+site_content,updated_at,timestamp with time zone
+symptoms,id,text
+symptoms,name,text
+symptoms,category,text
+symptoms,severities,jsonb
+symptoms,name_ar,text
+symptoms,name_en,text
+symptoms,is_critical,boolean
+treatments,id,text
+treatments,name,text
+treatments,description,text
+treatments,type,text
+treatments,dosage,text
+treatments,instructions,text
+treatments,duration,text
+treatments,side_effects,jsonb
+treatments,precautions,jsonb
+treatments,price,bigint
